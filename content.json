@@ -145,5 +145,8 @@
   },
   "footer": {
     "text": "Copyright ©2025 My Portfolio by Sasha Sohrabi."
+  },
+  "errorPage": {
+    "imageUrl": "/images/404-error-page.gif"
   }
 }
