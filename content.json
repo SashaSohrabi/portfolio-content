@@ -38,7 +38,7 @@
       "title": "Nuxt Tracking",
       "imageUrl": "/images/nuxt-tracking.webp",
       "technologies": ["Nuxt 3", "Supabase", "@nuxt/ui", "Zod"],
-      "sourceCode": "https://github.com/SashaSohrabi/nuxt-tracking",
+      "sourceCode": "https://github.com/SashaSohrabi/Nuxt-Tracking-App",
       "description": "A minimal Nuxt 3 application integrated with Supabase for authentication. Features form validation with Zod, seeded data using Faker, and a clean UI powered by @nuxt/ui. Deployed on Vercel for fast global access."
     },
     {
