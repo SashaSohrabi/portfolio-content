@@ -34,6 +34,14 @@
       "description": "An e-commerce platform built with React.js and Redux for state management. Features Firebase authentication, Stripe payments, and styled-components for a modern UI."
     },
     {
+      "id": "nuxt-tracking",
+      "title": "Nuxt Tracking",
+      "imageUrl": "/images/nuxt-tracking.webp",
+      "technologies": ["Nuxt 3", "Supabase", "@nuxt/ui", "Zod"],
+      "sourceCode": "https://github.com/SashaSohrabi/nuxt-tracking",
+      "description": "A minimal Nuxt 3 application integrated with Supabase for authentication. Features form validation with Zod, seeded data using Faker, and a clean UI powered by @nuxt/ui. Deployed on Vercel for fast global access."
+    },
+    {
       "id": "vue3-portfolio",
       "title": "Vue 3 Portfolio",
       "imageUrl": "/images/portfolio.webp",
