@@ -19,7 +19,7 @@
   "projects": [
     {
       "id": "custom-video-player",
-      "title": "Custom Video Player",
+      "title": "Vue Player",
       "imageUrl": "/images/custom-video-player.webp",
       "technologies": ["Vue 3", "Vite", "TypeScript", "SCSS", "lucide-vue-next"],
       "sourceCode": "https://github.com/SashaSohrabi/custom-video-player",
