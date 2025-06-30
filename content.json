@@ -18,6 +18,14 @@
   },
   "projects": [
     {
+      "id": "custom-video-player",
+      "title": "Custom Video Player",
+      "imageUrl": "/images/custom-video-player.webp",
+      "technologies": ["Vue 3", "Vite", "TypeScript", "SCSS", "lucide-vue-next"],
+      "sourceCode": “https://github.com/SashaSohrabi/custom-video-player”,
+      "description": "A responsive and accessible custom video player built with Vue 3, Vite, and TypeScript. Features include custom chapter navigation, playback controls (play/pause/replay, speed, skip), fullscreen toggle, closed captions, keyboard accessibility with ARIA roles, and SCSS-powered responsive styling. Lucide icons provide a consistent UI experience."
+    },
+    {
       "id": "slicks-slices",
       "title": "Slicks Slices",
       "imageUrl": "/images/slicks-slices.webp",
