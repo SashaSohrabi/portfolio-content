@@ -113,15 +113,15 @@
         "type": "phone",
         "label": "Phone (Germany)",
         "icon": "fa-solid fa-phone",
-        "href": "tel:+4915161002155",
-        "text": "+49 (151) 61002155"
+        "href": "tel:+380635676242",
+        "text": "+380 (63) 5676242"
       },
       {
         "type": "email",
         "label": "Email",
         "icon": "fa-solid fa-envelope",
-        "href": "mailto:contact@sashasohrabi.com",
-        "text": "contact@sashasohrabi.com"
+        "href": "mailto:shb.sohrabi@gmail.com",
+        "text": "shb.sohrabi@gmail.com"
       }
     ],
     "socialLinks": [
@@ -133,7 +133,7 @@
       {
         "platform": "LinkedIn",
         "icon": "fa-brands fa-linkedin",
-        "href": "https://www.linkedin.com/in/sasha-sohrabi-8b4533120/"
+        "href": "https://www.linkedin.com/in/sashasohrabi/"
       },
       {
         "platform": "GitHub",
