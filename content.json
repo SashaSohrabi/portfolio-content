@@ -119,22 +119,6 @@
     "title": "Contact Me",
     "description": "Feel free to reach out with any questions, inquiries, or collaboration requests.",
     "backgroundImageUrl": "/images/patterned-bg-img.webp",
-    "contactDetails": [
-      {
-        "type": "phone",
-        "label": "Phone (Germany)",
-        "icon": "fa-solid fa-phone",
-        "href": "tel:+380635676242",
-        "text": "+380 (63) 5676242"
-      },
-      {
-        "type": "email",
-        "label": "Email",
-        "icon": "fa-solid fa-envelope",
-        "href": "mailto:shb.sohrabi@gmail.com",
-        "text": "shb.sohrabi@gmail.com"
-      }
-    ],
     "socialLinks": [
       {
         "platform": "WhatsApp",
@@ -172,7 +156,8 @@
     }
   },
   "footer": {
-    "text": "Copyright ©2025 My Portfolio by Sasha Sohrabi."
+    "startYear": 2025,
+    "text": "My Portfolio by Sasha Sohrabi."
   },
   "errorPage": {
     "imageUrl": "/images/404-error-page.gif"
