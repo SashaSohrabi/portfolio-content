@@ -21,7 +21,13 @@
       "id": "custom-video-player",
       "title": "Vue Player",
       "imageUrl": "/images/custom-video-player.webp",
-      "technologies": ["Vue 3", "Vite", "TypeScript", "SCSS", "lucide-vue-next"],
+      "technologies": [
+        "Vue 3",
+        "Vite",
+        "TypeScript",
+        "SCSS",
+        "lucide-vue-next"
+      ],
       "sourceCode": "https://github.com/SashaSohrabi/custom-video-player",
       "description": "A responsive and accessible custom video player built with Vue 3, Vite, and TypeScript. Features include custom chapter navigation, playback controls (play/pause/replay, speed, skip), fullscreen toggle, closed captions, keyboard accessibility with ARIA roles, and SCSS-powered responsive styling. Lucide icons provide a consistent UI experience."
     },
@@ -29,7 +35,12 @@
       "id": "slicks-slices",
       "title": "Slicks Slices",
       "imageUrl": "/images/slicks-slices.webp",
-      "technologies": ["Gatsby.js", "Sanity CMS", "Styled Components", "GraphQL"],
+      "technologies": [
+        "Gatsby.js",
+        "Sanity CMS",
+        "Styled Components",
+        "GraphQL"
+      ],
       "sourceCode": "https://github.com/SashaSohrabi/slicks-slices",
       "description": "A modern pizza ordering platform built with Gatsby.js and Sanity.io. Features dynamic GraphQL queries, styled-components, and CMS-powered content management."
     },
@@ -90,7 +101,7 @@
     "description": "I am a passionate Frontend Developer with extensive experience in building efficient, scalable web applications using modern technologies such as JavaScript, TypeScript, Vue.js, Nuxt.js, and React.js. Throughout my career, I have focused on crafting sophisticated web components, optimizing performance, and ensuring seamless user experiences across diverse projects for international clients.\n\nDriven by a strong commitment to continuous professional growth, I thrive in dynamic environments where innovation and collaboration are valued. I excel in adapting to various team settings and take pride in delivering clean, maintainable code while meeting tight deadlines. My hands-on experience with CI/CD pipelines, testing frameworks, and modern development methodologies ensures I can contribute effectively to both frontend-focused and full-stack projects.\n\nCurrently, I am seeking new opportunities where I can leverage my frontend expertise with Vue.js and React.js while expanding my backend knowledge with Node.js. I am particularly interested in roles that challenge me technically and allow me to work within inclusive teams that prioritize cutting-edge solutions and ongoing learning.",
     "resumeButton": {
       "text": "Download My Resume",
-      "url": "/SashaSohrabi_CV_2025.pdf",
+      "url": "/SashaSohrabi_CV.pdf",
       "fileName": "Sasha_Sohrabi_Resume.pdf"
     },
     "imageUrl": "/images/section-image.webp",
