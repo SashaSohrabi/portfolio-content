@@ -1,19 +1,19 @@
 {
   "meta": {
     "Home": {
-      "title": "Front-End Web Developer - Portfolio Website",
-      "description": "Welcome to my portfolio website showcasing my frontend development skills.",
-      "keywords": "frontend developer portfolio, Vue.js developer, React.js developer, hire frontend developer, JavaScript expert, web developer portfolio, UI/UX web developer, Sasha Sohrabi web developer"
+      "title": "Sasha Sohrabi | Web Development, Cloud & Infrastructure",
+      "description": "Explore my professional portfolio featuring web development experience and technical knowledge in cloud computing, IT infrastructure, networking, and infrastructure automation.",
+      "keywords": "Sasha Sohrabi, IT professional, web development, full-stack development, frontend development, cloud computing, Microsoft Azure, IT infrastructure, networking, infrastructure automation, Terraform, Docker, Linux, JavaScript, TypeScript, Vue.js, React.js"
     },
     "Portfolio": {
-      "title": "My Work - Frontend Projects",
-      "description": "Explore my frontend projects including Vue.js, Nuxt.js, and React work.",
-      "keywords": "frontend projects, Vue.js projects, React.js portfolio, modern web applications, JavaScript projects, UI/UX case studies, web development showcase, responsive design examples, best frontend practices, CSS animations and interactions"
+      "title": "Portfolio - Projects | Sasha Sohrabi",
+      "description": "Explore my web development projects featuring modern frameworks, responsive interfaces, reusable components, and full-stack technologies.",
+      "keywords": "web development portfolio, frontend projects, full-stack projects, Vue.js projects, Nuxt.js projects, React.js projects, JavaScript, TypeScript, modern web applications, responsive design, software development, Sasha Sohrabi"
     },
     "ContactMe": {
-      "title": "Contact Me - Get in Touch",
-      "description": "Want to discuss a project or job opportunity? Get in touch with me through my contact page.",
-      "keywords": "contact frontend developer, hire web developer, contact Sasha Sohrabi"
+      "title": "Contact Me | Sasha Sohrabi",
+      "description": "Get in touch to discuss professional opportunities, projects, and collaborations in web development, cloud computing, and IT infrastructure.",
+      "keywords": "contact Sasha Sohrabi, IT professional, web developer, full-stack developer, cloud computing, IT infrastructure, professional opportunities, collaboration"
     }
   },
   "projects": [
@@ -86,19 +86,28 @@
     }
   ],
   "menuLinks": [
-    { "name": "Home", "path": "/" },
-    { "name": "Portfolio", "path": "/portfolio" },
-    { "name": "Contact Me", "path": "/contact" }
+    {
+      "name": "Home",
+      "path": "/"
+    },
+    {
+      "name": "Portfolio",
+      "path": "/portfolio"
+    },
+    {
+      "name": "Contact Me",
+      "path": "/contact"
+    }
   ],
   "banner": {
-    "title": "Crafting Modern Web Experiences",
-    "description": "Front-End Developer | Passionate About Performance & UX",
+    "title": "Web Development, Cloud & Infrastructure",
+    "description": "Full-Stack Development | Cloud Computing | Networking | Infrastructure Automation",
     "backgroundImageUrl": "/images/banner.webp"
   },
   "about": {
     "title": "About Me",
     "fullName": "Sasha Sohrabi",
-    "description": "I am a passionate Frontend Developer with extensive experience in building efficient, scalable web applications using modern technologies such as JavaScript, TypeScript, Vue.js, Nuxt.js, and React.js. Throughout my career, I have focused on crafting sophisticated web components, optimizing performance, and ensuring seamless user experiences across diverse projects for international clients.\n\nDriven by a strong commitment to continuous professional growth, I thrive in dynamic environments where innovation and collaboration are valued. I excel in adapting to various team settings and take pride in delivering clean, maintainable code while meeting tight deadlines. My hands-on experience with CI/CD pipelines, testing frameworks, and modern development methodologies ensures I can contribute effectively to both frontend-focused and full-stack projects.\n\nCurrently, I am seeking new opportunities where I can leverage my frontend expertise with Vue.js and React.js while expanding my backend knowledge with Node.js. I am particularly interested in roles that challenge me technically and allow me to work within inclusive teams that prioritize cutting-edge solutions and ongoing learning.",
+    "description": "I am an IT professional with a background in frontend and full-stack web development, complemented by knowledge of cloud computing, IT infrastructure, networking, and infrastructure automation.\n\nMy professional experience includes developing modern web applications, reusable components, and responsive user interfaces using JavaScript, TypeScript, Vue.js, React, and related technologies. My technical background also covers backend development with Node.js and Express.js, REST APIs, Python, SQL, and MongoDB.\n\nBeyond web development, my technical competencies include Microsoft Azure, Linux, Windows Server, virtualization, and networking technologies such as TCP/IP, DNS, and DHCP.\n\nI am familiar with Infrastructure as Code (IaC) using Terraform, containerization with Docker, Bash scripting, and cloud resource provisioning. My professional experience also includes version control with Git, CI/CD pipelines with GitHub Actions, and automated testing.\n\nThroughout my professional career, I have contributed to international projects within multidisciplinary teams, focusing on performance, accessibility, code quality, maintainability, and agile development practices.\n\nMy technical background combines application development with an understanding of the infrastructure and technologies that support modern IT environments.",
     "resumeButton": {
       "text": "Download My Resume",
       "url": "/SashaSohrabi_CV.pdf",
@@ -123,7 +132,7 @@
       {
         "platform": "WhatsApp",
         "icon": "fa-brands fa-whatsapp",
-        "href": " https://wa.me/+380635676242"
+        "href": "https://wa.me/380635676242"
       },
       {
         "platform": "LinkedIn",
