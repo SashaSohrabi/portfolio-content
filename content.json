@@ -18,6 +18,19 @@
   },
   "projects": [
     {
+      "id": "it-asset-manager",
+      "title": "IT Asset Manager",
+      "imageUrl": "/images/it-asset-manager.webp",
+      "technologies": [
+        "Python",
+        "Flet",
+        "SQLite",
+        "Render"
+      ],
+      "sourceCode": "https://github.com/SashaSohrabi/Python/tree/main/ZUMO/MAP_ITAM",
+      "description": "An IT inventory app built with Python, Flet, and SQLite. Track hardware assignments, locations, and software licenses, flag upcoming warranty expirations, and import or export inventory as CSV. The interface supports English and German."
+    },
+    {
       "id": "custom-video-player",
       "title": "Vue Player",
       "imageUrl": "/images/custom-video-player.webp",
